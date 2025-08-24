@@ -4,6 +4,7 @@ import nextjsauth from "../../assets/nextjsauth.png";
 import pcb from "../../assets/pcb.png";
 import t2d2 from "../../assets/t2d2.png";
 import segshop from "../../assets/segshop.png";
+import blogimg from "../../assets/blogapp.png";
 import { Element } from "react-scroll";
 
 const Projects = () => {
@@ -76,6 +77,19 @@ const Projects = () => {
       link: "https://shop.seg.swiss/#/home",
       codeLink: "#",
       techonology: " ANGULAR, PYTHON, BOOTSTRAP, RXJS",
+    },
+    {
+      img: blogimg,
+      name: "Blog App ",
+      dec: `This is blog app to read tech artical using ReactJS`,
+      topic: [
+        "Explore Tech Artical",
+        "Responsive design",
+        "Other...",
+      ],
+      link: "#",
+      codeLink: "#",
+      techonology: " ReactJS, BOOTSTRAP",
     },
   ];
 

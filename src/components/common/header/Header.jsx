@@ -31,10 +31,10 @@ const Header = () => {
       >
         <div className="w-[100%] px-3 mx-auto flex flex-row justify-between">
           <div className="  flex items-center font-bold font-serif max-[768px]:w-[50%]">
-            <h1 className=" text-[0.7rem] md:text-[1rem] font-mono font-bold text-[#e2e2e2] flex justify-center items-center gap-2">
+            {/* <h1 className=" text-[0.7rem] md:text-[1rem] font-mono font-bold text-[#e2e2e2] flex justify-center items-center gap-2">
               <div className="h-[0.6rem] w-[0.6rem] rounded-full bg-green-400 flex"></div>{" "}
               Available For Work
-            </h1>
+            </h1> */}
           </div>
           <div className=" z-20 flex justify-center max-[1000px]:ml-20  ">
             <button className=" min-[769px]:hidden " onClick={toggleMenu}>
@@ -49,7 +49,7 @@ const Header = () => {
               </svg>
             </button>
             <ul className="max-[769px]:hidden flex flex-row  text-[1.4rem] mx-auto items-center gap-10 ">
-              {["home", "about", "skills", "projects", "services"].map(
+              {["home", "about", "skills", "projects"].map(
                 (item) => (
                   <li
                     key={item}
@@ -95,7 +95,7 @@ const Header = () => {
           </div>
 
           <ul className="flex flex-col  text-[1.4rem] mx-auto items-center gap-[3rem] ">
-            {["home", "about", "skills", "projects", "services"].map((item) => (
+            {["home", "about", "skills", "projects"].map((item) => (
               <li
                 key={item}
                 className="text-[#ffffff] text-[1.2rem] cursor-pointer font-semibold font-serif"
@@ -114,8 +114,9 @@ const Header = () => {
 
           <div className="flex w-full my-2  justify-evenly items-center">
             <a
-              href="https://www.instagram.com/save_point4u/"
+              href="https://www.instagram.com/"
               className=" dark:hover:text-white"
+              target="_blank"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -128,8 +129,9 @@ const Header = () => {
               <span className="sr-only">instagram page</span>
             </a>
             <a
-              href="https://www.youtube.com/@Raj_odedara4u"
+              href="https://www.youtube.com/@vishnumevada-5593"
               className="text-gray-500 hover:text-gray-900 dark:hover:text-white ms-5"
+              target="_blank"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -147,8 +149,9 @@ const Header = () => {
               <span className="sr-only">Youtube community</span>
             </a>
             <a
-              href="https://x.com/RAJBHAI4955"
+              href="https://x.com"
               className="text-gray-500 hover:text-gray-900 dark:hover:text-white ms-5"
+              target="_blank"
             >
               <svg
                 className="w-6"
@@ -166,8 +169,9 @@ const Header = () => {
               <span className="sr-only">Twitter page</span>
             </a>
             <a
-              href="https://github.com/RajOdedara4u"
+              href="https://github.com/vishnu-mevada"
               className="text-gray-500 hover:text-gray-900 dark:hover:text-white ms-5"
+              target="_blank"
             >
               <svg
                 className="w-6"
@@ -184,7 +188,7 @@ const Header = () => {
               </svg>
               <span className="sr-only">GitHub account</span>
             </a>
-            <a href="https://www.linkedin.com/in/raj-maher" className=" ms-5">
+            <a href="https://www.linkedin.com/in/vishnu-mevada-46b107128/" target="_blank" className=" ms-5">
               <svg
                 className="fill-gray-500 hover:fill-gray-900 dark:hover:fill-white w-6"
                 xmlns="http://www.w3.org/2000/svg"
